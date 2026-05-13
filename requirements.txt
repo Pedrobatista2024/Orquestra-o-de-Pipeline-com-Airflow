@@ -1,0 +1,6 @@
+requests
+pandas
+apache-airflow-providers-sqlite
+sqlalchemy
+pendulum
+pytz
